@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FG DEGREE COLLEGE</title>
+<style>
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Arial, sans-serif; background:#f4f6f8; color:#333; line-height:1.6; }
+
+    header {
+        background:#0b3c5d; color:white; display:flex; justify-content:space-between; align-items:center;
+        padding:15px 30px; position:sticky; top:0; z-index:1000;
+    }
+    header h1 { font-size:24px; }
+    nav a { color:white; margin:0 12px; text-decoration:none; font-weight:bold; transition:0.3s; }
+    nav a:hover { text-decoration:underline; }
+
+    
+    .hero {
+        background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                    url('college pic.webp') no-repeat center/cover;
+        color:white; text-align:center; padding:120px 20px;
+    }
+    .hero h2 { font-size:50px; margin-bottom:20px; }
+    .hero p { font-size:20px; max-width:600px; margin:auto; }
+    .hero button {
+        margin-top:25px; padding:14px 30px; font-size:18px;
+        border:none; background:#f4d35e; color:#0b3c5d; border-radius:6px; cursor:pointer;
+    }
+    .hero button:hover { background:#eacb4f; }
+
+    .section { padding:60px 20px; text-align:center; }
+    .section h2 { color:#0b3c5d; font-size:36px; margin-bottom:40px; }
+    .cards { display:flex; justify-content:center; flex-wrap:wrap; gap:25px; }
+    .card {
+        background:white; width:280px; padding:25px; border-radius:12px;
+        box-shadow:0 6px 15px rgba(0,0,0,0.1); transition:0.3s;
+    }
+    .card:hover { transform:translateY(-8px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+    .card h3 { color:#0b3c5d; margin-bottom:15px; }
+
+    
+    footer { background:#0b3c5d; color:white; text-align:center; padding:20px; }
+</style>
+</head>
+<body>
+
+
+<header>
+    <h1>FG DEGREE COLLEGE</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#departments">Departments</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <h2>Welcome to FGDC College</h2>
+    <p>Empowering students with knowledge, skills, and values for a brighter future.</p>
+    <button id="applyBtn">Apply Now</button>
+</section>
+
+
+<section class="section" id="about">
+    <h2>Why Choose Us?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Qualified Faculty</h3>
+            <p>Learn from experienced and dedicated teachers who focus on your success.</p>
+        </div>
+        <div class="card">
+            <h3>Modern Campus</h3>
+            <p>State-of-the-art facilities, labs, and classrooms for a complete learning experience.</p>
+        </div>
+        <div class="card">
+            <h3>Career Support</h3>
+            <p>Guidance, internships, and placement support for a bright career ahead.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="section" id="departments">
+    <h2>Our Departments</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Science</h3>
+            <p>Physics, Chemistry, Biology, and more with hands-on learning.</p>
+        </div>
+        <div class="card">
+            <h3>Arts & Humanities</h3>
+            <p>Literature, History, and Social Sciences programs for holistic education.</p>
+        </div>
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Learn modern programming, AI, and technology innovations.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@fgdc.edu.pk | Phone: +92 300 1234567 | Address: City, Pakistan</p>
+</section>
+
+<footer>
+    <p>© 2025 FGDC COLLEGE | All Rights Reserved</p>
+</footer>
+
+
+</script>
+
+</body>
+</html>
